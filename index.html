@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Психолог Виктория Колесникова | Помощь родителям особенных детей</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4a7b9d;
+            --secondary-color: #f8b500;
+            --accent-color: #e76f51;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(74, 123, 157, 0.8), rgba(74, 123, 157, 0.9)), url('https://i.ibb.co/q3gLH2Rt/2025-11-04-23-18-20.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 100px;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary-color);
+        }
+        
+        .service-card {
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(74, 123, 157, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 0.7rem 1.5rem;
+            font-weight: 600;
+        }
+        
+        .btn-primary:hover {
+            background-color: #3a6a8d;
+            border-color: #3a6a8d;
+        }
+        
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            color: #333;
+            padding: 0.7rem 1.5rem;
+            font-weight: 600;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e6a500;
+            border-color: #e6a500;
+            color: #333;
+        }
+        
+        .testimonial-card {
+            border-left: 4px solid var(--secondary-color);
+            padding-left: 1.5rem;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 3rem 0;
+        }
+        
+        .contact-info i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+        
+        .about-img {
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .nav-link {
+            font-weight: 500;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span style="color: var(--primary-color);">Виктория Колесникова</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Обо мне</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Услуги</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#approach">Подход</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Отзывы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Контакты</a>
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn-primary ms-lg-3">Записаться на консультацию</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">Психологическая помощь родителям особенных детей</h1>
+                    
+                  <p class="lead mb-4">Профессиональная поддержка в принятии диагноза, адаптации и создании гармоничной среды для развития вашего ребенка</p>
+                    <a href="#contact" class="btn btn-secondary btn-lg me-2">Записаться на консультацию</a>
+                    <a href="#about" class="btn btn-outline-light btn-lg">Узнать больше</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://i.ibb.co/gMVBCnx5/2025-11-04-22-33-31.png" alt="Виктория Колесникова" class="img-fluid about-img">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Обо мне</h2>
+                    <p class="mb-4">Меня зовут Виктория Колесникова, я дипломированный психолог с опытом работы с семьями, воспитывающими детей с особыми потребностями.</p>
+                    <p class="mb-4">Я специализируюсь на помощи родителям, которые столкнулись с диагнозами РАС, СДВГ, ЗПР и другими особенностями развития у своих детей. Моя цель — помочь вам найти внутренние ресурсы, научиться справляться с эмоциональными нагрузками и создать поддерживающую среду для всей семьи.</p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Клинический психолог</li>
+                                <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Семейный терапевт</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Регулярное повышение квалификации</li>
+                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title d-inline-block">Мои услуги</h2>
+                    <p class="lead">Индивидуальный подход к каждой семье и ситуации</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Индивидуальные консультации</h4>
+                        <p class="text-center">Работа с эмоциональным состоянием, принятием диагноза, выгоранием и поиском ресурсов для родителей.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Семейная терапия</h4>
+                        <p class="text-center">Помощь в налаживании коммуникации между членами семьи, распределении ролей и создании поддерживающей среды.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Группы поддержки</h4>
+                        <p class="text-center">Регулярные встречи родителей, где можно поделиться опытом, получить поддержку и практические советы.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Психологическое просвещение</h4>
+                        <p class="text-center">Лекции и семинары по особенностям развития детей, стратегиям воспитания и самопомощи для родителей.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Консультации для педагогов</h4>
+                        <p class="text-center">Помощь воспитателям и учителям в создании инклюзивной среды и эффективном взаимодействии с особыми детьми.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h4 class="text-center mb-3">Кризисная поддержка</h4>
+                        <p class="text-center">Экстренная помощь в сложных ситуациях, связанных с поведением ребенка или эмоциональными кризисами в семье.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подход -->
+    <section id="approach" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title d-inline-block">Мой подход</h2>
+                    <p class="lead">Комплексная поддержка на всех этапах родительского пути</p>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Подход в работе" class="img-fluid about-img">
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="mb-4">
+                        <h4><i class="fas fa-hands text-primary me-2"></i> Эмпатия и принятие</h4>
+                        <p>Я создаю безопасное пространство, где вы можете быть собой, не боясь осуждения, и говорить о самых сложных переживаниях.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4><i class="fas fa-tools text-primary me-2"></i> Практические инструменты</h4>
+                        <p>Вместе мы разработаем конкретные стратегии и техники, которые помогут вам в повседневной жизни с особым ребенком.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4><i class="fas fa-seedling text-primary me-2"></i> Системный подход</h4>
+                        <p>Я рассматриваю ребенка в контексте всей семейной системы, что позволяет находить устойчивые решения проблем.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h4><i class="fas fa-rocket text-primary me-2"></i> Ориентация на ресурсы</h4>
+                        <p>Мы фокусируемся не только на трудностях, но и на сильных сторонах вашей семьи, помогая раскрыть внутренний потенциал.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title d-inline-block">Отзывы клиентов</h2>
+                    <p class="lead">Истории семей, которым я помогла</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded h-100">
+                        <p class="mb-3">"После диагноза аутизм у сына я была в отчаянии. Виктория помогла мне принять ситуацию и найти силы двигаться дальше. Теперь я знаю, как помочь своему ребенку и себе."</p>
+                        <div class="d-flex align-items-center">
+                            <div>
+                                <h5 class="mb-0">Марина</h5>
+                                <small>мама 6-летнего Артема</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded h-100">
+                        <p class="mb-3">"Группы поддержки стали для меня настоящим спасением. Понимание, что ты не один, и практические советы от Виктории и других родителей бесценны."</p>
+                        <div class="d-flex align-items-center">
+                            <div>
+                                <h5 class="mb-0">Ольга</h5>
+                                <small>мама 8-летней Софии с СДВГ</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card bg-white p-4 rounded h-100">
+                        <p class="mb-3">"Семейная терапия помогла нам переосмыслить отношения и распределить обязанности. Теперь мы команда, а не просто родители, которые постоянно устают."</p>
+                        <div class="d-flex align-items-center">
+                            <div>
+                                <h5 class="mb-0">Сергей и Ирина</h5>
+                                <small>родители 5-летнего Максима с ЗПР</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title d-inline-block">Записаться на консультацию</h2>
+                    <p class="lead">Свяжитесь со мной удобным для вас способом</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body text-center p-4">
+                                    <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                                    <h4>Телефон</h4>
+                                    <p>+7 (XXX) XXX-XX-XX</p>
+                                    <small class="text-muted">Пн-Пт с 9:00 до 18:00</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body text-center p-4">
+                                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                                    <h4>Email</h4>
+                                    <p>victoria@kolesnikova.space</p>
+                                    <small class="text-muted">Отвечаю в течение 24 часов</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-0 shadow-sm mt-4">
+                        <div class="card-body p-4">
+                            <h4 class="text-center mb-4">Форма обратной связи</h4>
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Ваше имя</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Телефон</label>
+                                        <input type="tel" class="form-control" id="phone" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Сообщение</label>
+                                    <textarea class="form-control" id="message" rows="4" placeholder="Кратко опишите вашу ситуацию..."></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">Отправить заявку</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="mb-4">Виктория Колесникова</h4>
+                    <p>Психологическая помощь родителям особенных детей. Поддержка, понимание и практические решения для вашей семьи.</p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h4 class="mb-4">Контакты</h4>
+                    <div class="contact-info">
+                        <!-- <p class="mb-2"><i class="fas fa-phone"></i> +7 (XXX) XXX-XX-XX</p>
+                         -->
+                        <p class="mb-2"><i class="fas fa-envelope"></i> victoria@kolesnikova.space</p>
+                        <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Загородное шоссе 5к2</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="mb-4">Часы приема</h4>
+                    <p class="mb-2">Понедельник - Пятница: 9:00 - 18:00</p>
+                    <p class="mb-2">Суббота: 10:00 - 15:00</p>
+                    <p>Воскресенье: выходной</p>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2023 Виктория Колесникова. Все права защищены.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-telegram fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
